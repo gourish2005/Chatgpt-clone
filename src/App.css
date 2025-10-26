@@ -1,0 +1,178 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  font-size: 62.5%;
+}
+body{
+  background-color: rgb(3,0,31);
+  color: white;
+  font-family: 'Poppins';
+}
+
+.app{
+  min-height: 100vh;
+  display:flex;
+}
+.sidebar{
+   flex: 3;
+   border-right: 1px solid rgb(100,100,100);
+   
+   
+   
+}
+.main{
+  flex: 9;
+}
+.logo{
+  margin-right: 1rem;
+}
+.brand{
+  font-size: 2rem;
+}
+.upperside{
+  padding: 2.5rem;
+  height: 70%;
+
+}
+.uppersidetop{
+  display: flex;
+  align-items:center;
+  margin-bottom: 3rem;
+
+}
+.addbtn{
+  height: 2rem;
+  padding-right: 1.5rem;
+  
+}
+.midbtn{
+
+  background-color: #5649e1;
+  color: white;
+  padding-right: 1.5rem;
+  font-size: 1.5rem;
+  width: 30rem;
+  display: flex;
+  align-items:center;
+  justify-content: center;
+  margin-bottom: 3rem;
+  border-radius: 0.5rem;
+  height: 5rem;
+  margin: 1px auto;
+}
+.query{
+  background-color: transparent;
+  width: 30rem;
+  display: flex;
+  align-items: center;
+  padding-right: 1.5rem;
+  height: 5rem;
+  margin-bottom: 5rem;
+  border: 1px solid  rgb(98,98,98,1);
+  color: rgb(222,222,222,1);
+  margin: 1rem auto;
+ 
+
+
+}
+.query>img{
+  margin-left: 0.5rem;
+  margin-right: 1.75rem;
+  object-fit: cover;
+  height: 2rem;
+}
+.lowerside{
+  padding: 2rem;
+}
+
+.listitems{
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  margin-left: 2rem;
+
+}
+.listitemsimg{
+  height: 1.5rem;
+  margin-right: 1.5rem;
+}
+.listitems:nth-child(3)>.listitemsimg{
+  margin-right: 1.3rem;
+}
+.main{
+  min-height: calc(100vh-14rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 6rem 10rem;
+  margin-bottom: 0;
+}
+.chatfooter{
+  margin-top: auto;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+.inp{
+  padding: 0.5rem;
+  background-color: rgb(28,30,58,1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  width: 70rem;
+}
+.inp>input{
+width: 66rem;
+outline: none;
+padding: 1.25;
+color: white;
+}
+.inp>input, .send{
+  background-color: transparent;
+  border: none;
+}
+.last{
+  margin: 2rem 0;
+}
+.chats{
+  overflow: hidden;
+  overflow-y: scroll;
+  scroll-behavior: smooth;
+  width: 100%;
+  max-width: 70rem;
+  height: calc(100vh-17rem);
+}
+.chat{
+  margin: 1rem;
+  padding: 2rem 3rem;
+  font-size: 1.2rem;
+  display: flex;
+  align-items:flex-start ;
+  text-align: justify;
+
+}
+.chatimg{
+  object-fit: cover;
+  height: 5rem;
+  width: 5rem;
+  border-radius: 10rem;
+  margin-right: 3rem;
+}
+.bot{
+  background-color: rgb(28,30,58,1);
+  width: fit-content;
+  border-radius: 0.5rem;
+
+}
+.txt{
+  line-height: 2.4rem;
+  color: rgb(222,222,222,1);
+}
